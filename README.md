@@ -1,5 +1,5 @@
-# Schoolwhool
-Learn AI, Prepare, Get Hired.
+# Machine Learning & Python Journey
 
+![SchoolWhool Machine Learning Path](./assets/schoolwhool-hero.png)
 
-These are my self-checking notebook exercises completed from the schoolwhool website as I am self-learning ML and AI. 
+Documenting my hands-on progression through Python, data tools, maths/stats, machine learning, deep learning, and generative AI, using notebook exercises completed from the [SchoolWhool](https://www.schoolwhool.com/) website. 
